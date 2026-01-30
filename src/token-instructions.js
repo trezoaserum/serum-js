@@ -3,7 +3,7 @@ import {
   PublicKey,
   SYSVAR_RENT_PUBKEY,
   TransactionInstruction,
-} from '@solana/web3.js';
+} from '@trezoa/web3.js';
 import { publicKeyLayout } from './layout';
 
 // NOTE: Update these if the position of arguments for the initializeAccount instruction changes

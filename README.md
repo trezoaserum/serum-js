@@ -1,35 +1,35 @@
-[![npm (scoped)](https://img.shields.io/npm/v/@project-serum/serum)](https://www.npmjs.com/package/@project-serum/serum)
-[![Build Status](https://travis-ci.com/project-serum/serum-js.svg?branch=master)](https://travis-ci.com/project-serum/serum-js)
+[![npm (scoped)](https://img.shields.io/npm/v/@trezoa-serum/serum)](https://www.npmjs.com/package/@trezoa-serum/serum)
+[![Build Status](https://travis-ci.com/trezoa-serum/serum-js.svg?branch=master)](https://travis-ci.com/trezoa-serum/serum-js)
 
 # Moved
 
-This repository has been moved to the serum-ts [monorepo](https://github.com/project-serum/serum-ts/tree/master/packages/serum).
+This repository has been moved to the serum-ts [monorepo](https://github.com/trezoa-serum/serum-ts/tree/master/packages/serum).
 
 # Serum JS Client Library
 
-JavaScript client library for interacting with the Project Serum DEX.
+JavaScript client library for interacting with the Trezoa Serum DEX.
 
 ## Installation
 
 Using npm:
 
 ```
-npm install @solana/web3.js @project-serum/serum
+npm install @trezoa/web3.js @trezoa-serum/serum
 ```
 
 Using yarn:
 
 ```
-yarn add @solana/web3.js @project-serum/serum
+yarn add @trezoa/web3.js @trezoa-serum/serum
 ```
 
 ## Usage
 
 ```js
-import { Account, Connection, PublicKey } from '@solana/web3.js';
-import { Market } from '@project-serum/serum';
+import { Account, Connection, PublicKey } from '@trezoa/web3.js';
+import { Market } from '@trezoa-serum/serum';
 
-let connection = new Connection('https://testnet.solana.com');
+let connection = new Connection('https://testnet.trezoa.com');
 let marketAddress = new PublicKey('...');
 let market = await Market.load(connection, marketAddress);
 
@@ -52,7 +52,7 @@ for (let order of asks) {
 
 // Placing orders
 let owner = new Account('...');
-let payer = new PublicKey('...'); // spl-token account
+let payer = new PublicKey('...'); // tpl-token account
 await market.placeOrder(connection, {
   owner,
   payer,
@@ -86,7 +86,7 @@ for (let openOrders of await market.findOpenOrdersAccountsForOwner(
   owner.publicKey,
 )) {
   if (openOrders.baseTokenFree > 0 || openOrders.quoteTokenFree > 0) {
-    // spl-token accounts to which to send the proceeds from trades
+    // tpl-token accounts to which to send the proceeds from trades
     let baseTokenAccount = new PublicKey('...');
     let quoteTokenAccount = new PublicKey('...');
 

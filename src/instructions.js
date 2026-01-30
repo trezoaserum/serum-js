@@ -7,7 +7,7 @@ import {
   u64,
   VersionedLayout,
 } from './layout';
-import { SYSVAR_RENT_PUBKEY, TransactionInstruction } from '@solana/web3.js';
+import { SYSVAR_RENT_PUBKEY, TransactionInstruction } from '@trezoa/web3.js';
 import { TOKEN_PROGRAM_ID } from './token-instructions';
 
 // NOTE: Update these if the position of arguments for the settleFunds instruction changes

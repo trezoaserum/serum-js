@@ -1,4 +1,4 @@
-import { PublicKey } from '@solana/web3.js';
+import { PublicKey } from '@trezoa/web3.js';
 import { getLayoutVersion } from './tokens_and_markets';
 
 export function supportsSrmFeeDiscounts(programId: PublicKey) {

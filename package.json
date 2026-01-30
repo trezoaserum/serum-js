@@ -1,9 +1,9 @@
 {
-  "name": "@project-serum/serum",
+  "name": "@trezoa-serum/serum",
   "version": "0.13.11",
   "description": "Library for interacting with the serum dex",
   "license": "MIT",
-  "repository": "project-serum/serum-js",
+  "repository": "trezoa-serum/serum-js",
   "main": "lib/index.js",
   "source": "src/index.js",
   "types": "lib/index.d.ts",
@@ -46,7 +46,7 @@
     "trailingComma": "all"
   },
   "dependencies": {
-    "@solana/web3.js": "0.86.1",
+    "@trezoa/web3.js": "0.86.1",
     "bn.js": "^5.1.2",
     "buffer-layout": "^1.2.0"
   },

@@ -14,7 +14,7 @@ import {
   Transaction,
   TransactionInstruction,
   TransactionSignature,
-} from '@solana/web3.js';
+} from '@trezoa/web3.js';
 import { decodeEventQueue, decodeRequestQueue } from './queue';
 import { Buffer } from 'buffer';
 import { getFeeTier, supportsSrmFeeDiscounts } from './fees';
@@ -1060,7 +1060,7 @@ export const _OPEN_ORDERS_LAYOUT_V1 = struct([
   publicKeyLayout('market'),
   publicKeyLayout('owner'),
 
-  // These are in spl-token (i.e. not lot) units
+  // These are in tpl-token (i.e. not lot) units
   u64('baseTokenFree'),
   u64('baseTokenTotal'),
   u64('quoteTokenFree'),
@@ -1083,7 +1083,7 @@ export const _OPEN_ORDERS_LAYOUT_V2 = struct([
   publicKeyLayout('market'),
   publicKeyLayout('owner'),
 
-  // These are in spl-token (i.e. not lot) units
+  // These are in tpl-token (i.e. not lot) units
   u64('baseTokenFree'),
   u64('baseTokenTotal'),
   u64('quoteTokenFree'),

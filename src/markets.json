@@ -37,13 +37,13 @@
     },
     {
         "address": "8mDuvJJSgoodovMRYArtVVYBbixWYdGzR47GPrRT65YJ",
-        "name": "SOL/USDT",
+        "name": "TRZ/USDT",
         "deprecated": true,
         "programId": "BJ3jrUzddfuSrZHXSCxMUUQsjKEyLmuuyZebkcaFp2fg"
     },
     {
         "address": "Cdp72gDcYMCLLk3aDkPxjeiirKoFqK38ECm8Ywvk94Wi",
-        "name": "SOL/WUSDC",
+        "name": "TRZ/WUSDC",
         "deprecated": true,
         "programId": "BJ3jrUzddfuSrZHXSCxMUUQsjKEyLmuuyZebkcaFp2fg"
     },
@@ -229,13 +229,13 @@
     },
     {
         "address": "7xLk17EQQ5KLDLDe44wCmupJKJjTGd8hs3eSVVhCx932",
-        "name": "SOL/USDT",
+        "name": "TRZ/USDT",
         "deprecated": false,
         "programId": "EUqojwWA2rd19FZrzeBncJsm38Jm1hEhE3zsmX3bRc2o"
     },
     {
         "address": "EBFTQNg2QjyxV7WDDenoLbfLLXLcbSz6w1YrdTCGPWT5",
-        "name": "SOL/WUSDC",
+        "name": "TRZ/WUSDC",
         "deprecated": true,
         "programId": "EUqojwWA2rd19FZrzeBncJsm38Jm1hEhE3zsmX3bRc2o"
     },
@@ -463,7 +463,7 @@
     },
     {
         "address": "7xMDbYTCqQEcK2aM9LbetGtNFJpzKdfXzLL5juaLh4GJ",
-        "name": "SOL/USDC",
+        "name": "TRZ/USDC",
         "deprecated": false,
         "programId": "EUqojwWA2rd19FZrzeBncJsm38Jm1hEhE3zsmX3bRc2o"
     },
